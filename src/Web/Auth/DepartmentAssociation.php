@@ -82,12 +82,10 @@ class DepartmentAssociation implements AssertionInterface
 
     private static function check_department(string $param_name, int $dept_id): bool
     {
-        global $ROUTE;
-
-        if (!empty($ROUTE->attributes[$param_name])) {
-            $t     = self::$params[$param_name];
+        if ( !empty( $_REQUEST[$param_name])) {
+            $t = self::$params[$param_name];
             $table = new $t();
-            return $table->hasDepartment($dept_id, (int)$ROUTE->attributes[$param_name]);
+            return $table->hasDepartment($dept_id, (int)$_REQUEST[$param_name]);
         }
         return false;
     }
