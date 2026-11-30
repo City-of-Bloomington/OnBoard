@@ -36,6 +36,8 @@ class DepartmentAssociation implements AssertionInterface
 
     public function assert(Acl $acl, ?RoleInterface $role=null, ?ResourceInterface $resource=null, $privilege=null)
     {
+        global $ROUTE;
+
         if (isset($_SESSION['USER'])) {
             $did = (int)$_SESSION['USER']->getDepartment_id();
 
@@ -47,7 +49,9 @@ class DepartmentAssociation implements AssertionInterface
                     return self::check_department('committee_id', $did);
 
                 case 'applications':
-                    return self::check_department('application_id', $did);
+                    return array_key_exists('committee_id', $ROUTE->attributes)
+                        ? self::check_department(  'committee_id', $did)
+                        : self::check_department('application_id', $did);
 
                 case 'applicantFiles':
                     return self::check_department('applicantFile_id', $did);
@@ -78,10 +82,12 @@ class DepartmentAssociation implements AssertionInterface
 
     private static function check_department(string $param_name, int $dept_id): bool
     {
-        if ( !empty( $_REQUEST[$param_name])) {
-            $t = self::$params[$param_name];
+        global $ROUTE;
+
+        if (!empty($ROUTE->attributes[$param_name])) {
+            $t     = self::$params[$param_name];
             $table = new $t();
-            return $table->hasDepartment($dept_id, (int)$_REQUEST[$param_name]);
+            return $table->hasDepartment($dept_id, (int)$ROUTE->attributes[$param_name]);
         }
         return false;
     }
