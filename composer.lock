@@ -121,16 +121,16 @@
         },
         {
             "name": "facile-it/php-jose-verifier",
-            "version": "1.0.0",
+            "version": "1.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/facile-it/php-jose-verifier.git",
-                "reference": "2fed59e21b28729c1fa57456ac129ffc2bc2c08e"
+                "reference": "13682d696deae475177814ddadb9b91a06150ec2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/facile-it/php-jose-verifier/zipball/2fed59e21b28729c1fa57456ac129ffc2bc2c08e",
-                "reference": "2fed59e21b28729c1fa57456ac129ffc2bc2c08e",
+                "url": "https://api.github.com/repos/facile-it/php-jose-verifier/zipball/13682d696deae475177814ddadb9b91a06150ec2",
+                "reference": "13682d696deae475177814ddadb9b91a06150ec2",
                 "shasum": ""
             },
             "require": {
@@ -152,9 +152,9 @@
                 "friendsofphp/php-cs-fixer": "^3.92.3",
                 "phpspec/prophecy-phpunit": "^2.0.1",
                 "phpunit/phpunit": "^10.5.60 || ^11.5.46 || ^12.0.0",
-                "rector/rector": "2.3.9",
+                "rector/rector": "2.9.2",
                 "spomky-labs/aes-key-wrap": "^7.0",
-                "vimeo/psalm": "^6.14.3"
+                "vimeo/psalm": "^7.0.0"
             },
             "type": "library",
             "autoload": {
@@ -193,26 +193,25 @@
             ],
             "support": {
                 "issues": "https://github.com/facile-it/php-jose-verifier/issues",
-                "source": "https://github.com/facile-it/php-jose-verifier/tree/1.0.0"
+                "source": "https://github.com/facile-it/php-jose-verifier/tree/1.0.1"
             },
-            "time": "2026-06-12T07:27:16+00:00"
+            "time": "2026-12-02T10:11:51+00:00"
         },
         {
             "name": "facile-it/php-openid-client",
-            "version": "1.0.0",
+            "version": "1.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/facile-it/php-openid-client.git",
-                "reference": "4257463518a8a9f1de6fe6014c130330030331fb"
+                "reference": "ce390b28ba8f4a7210c61faba907cf797665cdfc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/facile-it/php-openid-client/zipball/4257463518a8a9f1de6fe6014c130330030331fb",
-                "reference": "4257463518a8a9f1de6fe6014c130330030331fb",
+                "url": "https://api.github.com/repos/facile-it/php-openid-client/zipball/ce390b28ba8f4a7210c61faba907cf797665cdfc",
+                "reference": "ce390b28ba8f4a7210c61faba907cf797665cdfc",
                 "shasum": ""
             },
             "require": {
-                "ext-json": "*",
                 "facile-it/php-jose-verifier": "^1.0",
                 "php": "^8.2",
                 "php-http/discovery": "^1.6",
@@ -229,7 +228,7 @@
             },
             "require-dev": {
                 "dflydev/fig-cookies": "^2.0 || ^3.0",
-                "facile-it/facile-coding-standard": "^0.5.2 || ^1.0.0",
+                "facile-it/facile-coding-standard": "1.5.0",
                 "friendsofphp/php-cs-fixer": "^3.0",
                 "laminas/laminas-component-installer": "^2.1 || ^3.0",
                 "laminas/laminas-config-aggregator": "^1.1",
@@ -242,8 +241,9 @@
                 "phpspec/prophecy": "^1.10.3",
                 "phpspec/prophecy-phpunit": "^2.0",
                 "phpunit/phpunit": "^10.5.60 || ^11.5.46 || ^12.0.0",
+                "rector/rector": "2.9.2",
                 "symfony/console": "^4.3 || ^5.0 || ^6.0 || ^7.0 || ^8.0",
-                "vimeo/psalm": "^6.14.3"
+                "vimeo/psalm": "^6.14.3 || ^7.0.0"
             },
             "suggest": {
                 "dflydev/fig-cookies": "To use the SessionCookieMiddleware",
@@ -288,9 +288,9 @@
             ],
             "support": {
                 "issues": "https://github.com/facile-it/php-openid-client/issues",
-                "source": "https://github.com/facile-it/php-openid-client/tree/1.0.0"
+                "source": "https://github.com/facile-it/php-openid-client/tree/1.1.1"
             },
-            "time": "2026-06-12T10:57:47+00:00"
+            "time": "2026-12-02T10:13:39+00:00"
         },
         {
             "name": "firebase/php-jwt",
@@ -958,16 +958,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "8.6.0",
+            "version": "8.6.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "ba6574fd975ab16f87dc356729a36777c03851e8"
+                "reference": "d55f64afcb060d98a911f6c078e87059092f2aea"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/ba6574fd975ab16f87dc356729a36777c03851e8",
-                "reference": "ba6574fd975ab16f87dc356729a36777c03851e8",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/d55f64afcb060d98a911f6c078e87059092f2aea",
+                "reference": "d55f64afcb060d98a911f6c078e87059092f2aea",
                 "shasum": ""
             },
             "require": {
@@ -1065,7 +1065,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/8.6.0"
+                "source": "https://github.com/guzzle/guzzle/tree/8.6.2"
             },
             "funding": [
                 {
@@ -1081,7 +1081,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-22T16:48:13+00:00"
+            "time": "2026-12-01T23:28:28+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -1734,16 +1734,16 @@
         },
         {
             "name": "phpmailer/phpmailer",
-            "version": "v7.2.0",
+            "version": "v7.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/PHPMailer/PHPMailer.git",
-                "reference": "f5eb50148734d03bbbb81825c722c1889636d51a"
+                "reference": "d99b27ac13b658d8e3639b112f9153d57a57a552"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/PHPMailer/PHPMailer/zipball/f5eb50148734d03bbbb81825c722c1889636d51a",
-                "reference": "f5eb50148734d03bbbb81825c722c1889636d51a",
+                "url": "https://api.github.com/repos/PHPMailer/PHPMailer/zipball/d99b27ac13b658d8e3639b112f9153d57a57a552",
+                "reference": "d99b27ac13b658d8e3639b112f9153d57a57a552",
                 "shasum": ""
             },
             "require": {
@@ -1754,7 +1754,7 @@
             },
             "require-dev": {
                 "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
-                "doctrine/annotations": "^1.2.6 || ^1.13.3",
+                "doctrine/annotations": "^1.2.6",
                 "php-parallel-lint/php-console-highlighter": "^1.0.0",
                 "php-parallel-lint/php-parallel-lint": "^1.3.2",
                 "phpcompatibility/php-compatibility": "^10.0.0@dev",
@@ -1767,8 +1767,8 @@
                 "ext-imap": "Needed to support advanced email address parsing according to RFC822",
                 "ext-mbstring": "Needed to send email in multibyte encoding charset or decode encoded addresses",
                 "ext-openssl": "Needed for secure SMTP sending and DKIM signing",
-                "greew/oauth2-azure-provider": "Needed for Microsoft Azure XOAUTH2 authentication",
                 "hayageek/oauth2-yahoo": "Needed for Yahoo XOAUTH2 authentication",
+                "ipwsystems/oauth2-entraid-provider": "Needed for Microsoft Azure (Entra ID) XOAUTH2 authentication",
                 "league/oauth2-google": "Needed for Google XOAUTH2 authentication",
                 "psr/log": "For optional PSR-3 debug logging",
                 "symfony/polyfill-mbstring": "To support UTF-8 if the Mbstring PHP extension is not enabled (^1.2)",
@@ -1804,7 +1804,7 @@
             "description": "PHPMailer is a full-featured email creation and transfer class for PHP",
             "support": {
                 "issues": "https://github.com/PHPMailer/PHPMailer/issues",
-                "source": "https://github.com/PHPMailer/PHPMailer/tree/v7.2.0"
+                "source": "https://github.com/PHPMailer/PHPMailer/tree/v7.3.0"
             },
             "funding": [
                 {
@@ -1812,7 +1812,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-07T15:15:17+00:00"
+            "time": "2026-11-30T17:22:41+00:00"
         },
         {
             "name": "psr/cache",

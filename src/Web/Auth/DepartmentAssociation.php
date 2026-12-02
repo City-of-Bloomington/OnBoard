@@ -57,22 +57,22 @@ class DepartmentAssociation implements AssertionInterface
                     return self::check_department('applicantFile_id', $did);
 
                 case 'meetingFiles':
-                    return $privilege == 'add'
+                    return array_key_exists('meeting_id', $_REQUEST)
                         ? self::check_department(    'meeting_id', $did)
                         : self::check_department('meetingFile_id', $did);
 
                 case 'legislationFiles':
-                    return $privilege == 'add'
+                    return array_key_exists('legislation_id', $_REQUEST)
                         ? self::check_department(    'legislation_id', $did)
                         : self::check_department('legislationFile_id', $did);
 
                 case 'legislationActions':
-                    return $privilege == 'add'
+                    return array_key_exists('legislation_id', $_REQUEST)
                         ? self::check_department(      'legislation_id', $did)
                         : self::check_department('legislationAction_id', $did);
 
                 case 'reports':
-                    return $privilege == 'add'
+                    return array_key_exists('committee_id', $_REQUEST)
                         ? self::check_department('committee_id', $did)
                         : self::check_department(   'report_id', $did);
             }
