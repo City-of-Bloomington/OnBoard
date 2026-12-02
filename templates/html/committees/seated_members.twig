@@ -57,7 +57,10 @@
                 <div class="grid-row">
                     <strong>{{ _('seat') }}:</strong>
                     {% if isAllowed('seats', 'view') %}
-                    <a class="usa-link" href="{{ uri('seats.view', { seat_id: row.seat_id }) }}">{{ row.seat_name }}</a>
+                    <a class="usa-link" href="{{ uri('seats.view', { seat_id: row.seat_id }) }}">
+                        {{ row.seat_name }}
+                        {% if row.seat_code %}( {{ row.seat_code }} ){% endif %}
+                    </a>
                     {% else %}
                     {{ row.seat_name }}
                     {% endif %}
